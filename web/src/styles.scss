@@ -1,8 +1,9 @@
 /* You can add global styles to this file, and also import other style files */
+@use './styles/tokens';
+@use './styles/auth';
 @use './styles/base';
 @use './styles/reset';
 @use './styles/themes';
-@use './styles/tokens';
 
 app-root {
   display: flex;
