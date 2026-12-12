@@ -1,0 +1,29 @@
+header {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  margin: 0.5rem;
+}
+
+nav, ul, li {
+  display: flex;
+}
+
+ul {
+  margin: 0.5rem 5rem;
+  gap: 3rem;
+}
+
+li {
+  background-color: aliceblue;
+  border: 1px solid black;
+  border-radius: 1.5rem;
+}
+
+li > a {
+  display: grid;
+  place-items: center;
+  inline-size: 9rem;
+  padding: 0.5rem;
+  text-align: center;
+}

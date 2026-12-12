@@ -16,6 +16,9 @@
     "paths": {
       "@root/*": ["./src/app/root/*"],
       "@core/*": ["./src/app/core/*"],
+      "@api/*": ["./src/app/core/api/*"],
+      "@auth/*": ["./src/app/core/feature/auth/*"],
+      "@env": ["./src/environments/environment"],
       "@feature/*": ["./src/app/feature/*"],
     }
   },
