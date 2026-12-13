@@ -1,5 +1,6 @@
 import { Routes } from '@angular/router';
 import { AppNode } from '@core/data';
+import { AuthLayout } from './router/auth-layout/auth-layout';
 
 export const AuthRoutes: Routes = [
   {
@@ -8,6 +9,7 @@ export const AuthRoutes: Routes = [
     children: [
       {
         path: AppNode.DEFAULT,
+        component: AuthLayout,
         redirectTo: AppNode.SIGN_IN,
         pathMatch: 'full',
       },
